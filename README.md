@@ -9,10 +9,10 @@
 
 | No. | Practical |
 |-----|-----------|
-| 01 | [Knowledge Base](Unit_1/P01_KnowledgeBase.pro) |
+| 01 | [Knowledge Base](Unit_1/P01_KnowledgeBase.pl) |
 | 02 | [Arithmetic, Factorial and Fibonacci](Unit_1/P02_Arithmetic.pl) |
 | 03 | [List Operations](Unit_1/P03_ListOperations.pl) |
-| 04 | [College Timetable](Unit_1/P04_Timetable.pro) |
+| 04 | [College Timetable](Unit_1/P04_Timetable.pl) |
 | 05 | [Student Performance](Unit_1/P05_StudentPerformance.pl) |
 | 06 | [Breadth-First Search](Unit_1/P06_BFS.pl) |
 
